@@ -1,0 +1,16 @@
+{
+  "name": "steam-price-watch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local Steam price watcher with price history, alerts, and optional ITAD store-low lookup.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

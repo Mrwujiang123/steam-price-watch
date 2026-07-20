@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Steam Price Watch</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Steam Price Watch</p>
+        <h1>游戏降价监控</h1>
+      </div>
+      <div class="top-actions">
+        <button id="notifyButton" class="ghost-button" type="button" title="开启浏览器通知">通知</button>
+        <button id="refreshButton" class="primary-button" type="button" title="立即刷新所有关注项">刷新全部</button>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="control-band" aria-label="搜索和设置">
+        <form id="searchForm" class="search-form">
+          <label class="field wide">
+            <span>游戏名 / AppID / Steam 链接</span>
+            <input id="searchInput" name="query" autocomplete="off" placeholder="例如 Elden Ring 或 1245620">
+          </label>
+          <label class="field target-field">
+            <span>目标价</span>
+            <input id="targetInput" name="target" inputmode="decimal" placeholder="可选">
+          </label>
+          <div class="button-row">
+            <button class="primary-button" type="submit">搜索</button>
+            <button id="quickAddButton" class="ghost-button" type="button">添加</button>
+          </div>
+        </form>
+
+        <form id="settingsForm" class="settings-form">
+          <label class="field tiny">
+            <span>地区</span>
+            <input id="countryInput" maxlength="2" value="CN">
+          </label>
+          <label class="field small">
+            <span>语言</span>
+            <input id="languageInput" value="schinese">
+          </label>
+          <label class="field tiny">
+            <span>间隔</span>
+            <input id="pollInput" type="number" min="5" max="1440" step="5" value="30">
+          </label>
+          <label class="field key-field">
+            <span>ITAD Key（全量历史）</span>
+            <input id="itadKeyInput" type="password" autocomplete="off" placeholder="全量历史必填">
+          </label>
+          <button class="ghost-button" type="submit">保存设置</button>
+        </form>
+      </section>
+
+      <section id="statusStrip" class="status-strip" aria-label="状态"></section>
+      <section id="searchResults" class="search-results" aria-label="搜索结果"></section>
+
+      <section class="weekly-deals-section" aria-label="本周 Steam 促销榜">
+        <div class="section-heading weekly-deals-heading">
+          <div>
+            <p class="section-kicker">Steam 国区官方特惠</p>
+            <h2>本周促销榜</h2>
+          </div>
+          <div class="weekly-deals-actions">
+            <span id="weeklyDealsStatus" class="weekly-deals-status"></span>
+            <button id="weeklyDealsRefreshButton" class="ghost-button" type="button">更新榜单</button>
+          </div>
+        </div>
+        <div id="weeklyDeals" class="weekly-deals"></div>
+      </section>
+
+      <div class="layout">
+        <section class="watchlist-panel" aria-label="关注列表">
+          <div class="section-heading">
+            <h2>关注列表</h2>
+            <a class="export-link" href="/api/export" target="_blank" rel="noreferrer">导出 JSON</a>
+          </div>
+          <div id="watchlist" class="watchlist"></div>
+        </section>
+
+        <aside class="activity-panel" aria-label="提醒">
+          <div class="section-heading">
+            <h2>提醒</h2>
+            <button id="readAlertsButton" class="text-button" type="button">全部已读</button>
+          </div>
+          <div id="alerts" class="alerts"></div>
+        </aside>
+      </div>
+    </main>
+
+    <template id="emptyTemplate">
+      <div class="empty-state">
+        <strong>还没有关注游戏</strong>
+        <span>搜索后添加，页面会开始记录本地价格历史。</span>
+      </div>
+    </template>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

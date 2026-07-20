@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: steam-price-watch
+    env: docker
+    healthCheckPath: /healthz
+    envVars:
+      - key: DATA_DIR
+        value: /data
+      - key: PUBLIC_READ_ONLY
+        value: "true"
+      - key: ALLOW_BROWSER_ITAD_KEY
+        value: "false"
+      - key: ITAD_API_KEY
+        sync: false
+    disk:
+      name: steam-price-watch-data
+      mountPath: /data
+      sizeGB: 1

@@ -1,0 +1,494 @@
+[
+  {
+    "appid": 1245620,
+    "title": "ELDEN RING",
+    "aliases": ["艾尔登法环", "老头环", "法环", "黄金树", "交界地"],
+    "search": ["elden ring"]
+  },
+  {
+    "appid": 2358720,
+    "title": "Black Myth: Wukong",
+    "aliases": ["黑神话悟空", "黑神话", "悟空"],
+    "search": ["black myth wukong"]
+  },
+  {
+    "appid": 1174180,
+    "title": "Red Dead Redemption 2",
+    "aliases": ["荒野大镖客2", "荒野大镖客", "大表哥2", "大表哥", "救赎2", "西部大镖客"],
+    "search": ["red dead redemption 2", "rdr2"]
+  },
+  {
+    "appid": 271590,
+    "title": "Grand Theft Auto V",
+    "aliases": ["侠盗猎车手5", "侠盗猎车手", "给他爱5", "给他爱", "gta5", "gta v"],
+    "search": ["grand theft auto v", "gta v"]
+  },
+  {
+    "appid": 1091500,
+    "title": "Cyberpunk 2077",
+    "aliases": ["赛博朋克2077", "赛博朋克", "电驭叛客2077", "2077"],
+    "search": ["cyberpunk 2077"]
+  },
+  {
+    "appid": 292030,
+    "title": "The Witcher 3: Wild Hunt",
+    "aliases": ["巫师3", "巫师三", "猎魔人3", "狂猎"],
+    "search": ["the witcher 3", "witcher 3"]
+  },
+  {
+    "appid": 814380,
+    "title": "Sekiro: Shadows Die Twice",
+    "aliases": ["只狼", "只狼影逝二度", "影逝二度"],
+    "search": ["sekiro"]
+  },
+  {
+    "appid": 374320,
+    "title": "DARK SOULS III",
+    "aliases": ["黑暗之魂3", "黑魂3", "魂3", "黑暗灵魂3"],
+    "search": ["dark souls iii", "dark souls 3"]
+  },
+  {
+    "appid": 582010,
+    "title": "Monster Hunter: World",
+    "aliases": ["怪物猎人世界", "怪猎世界", "怪猎冰原", "mhw"],
+    "search": ["monster hunter world"]
+  },
+  {
+    "appid": 1446780,
+    "title": "MONSTER HUNTER RISE",
+    "aliases": ["怪物猎人崛起", "怪猎崛起", "怪猎rise", "mhr"],
+    "search": ["monster hunter rise"]
+  },
+  {
+    "appid": 2246340,
+    "title": "Monster Hunter Wilds",
+    "aliases": ["怪物猎人荒野", "怪猎荒野", "荒野怪猎"],
+    "search": ["monster hunter wilds"]
+  },
+  {
+    "appid": 367520,
+    "title": "Hollow Knight",
+    "aliases": ["空洞骑士", "小骑士"],
+    "search": ["hollow knight"]
+  },
+  {
+    "appid": 1030300,
+    "title": "Hollow Knight: Silksong",
+    "aliases": ["丝之歌", "空洞骑士丝之歌"],
+    "search": ["hollow knight silksong", "silksong"]
+  },
+  {
+    "appid": 413150,
+    "title": "Stardew Valley",
+    "aliases": ["星露谷物语", "星露谷", "像素谷"],
+    "search": ["stardew valley"]
+  },
+  {
+    "appid": 105600,
+    "title": "Terraria",
+    "aliases": ["泰拉瑞亚", "泰拉"],
+    "search": ["terraria"]
+  },
+  {
+    "appid": 294100,
+    "title": "RimWorld",
+    "aliases": ["环世界", "边缘世界"],
+    "search": ["rimworld"]
+  },
+  {
+    "appid": 108600,
+    "title": "Project Zomboid",
+    "aliases": ["僵尸毁灭工程", "僵尸毁灭", "僵毁"],
+    "search": ["project zomboid"]
+  },
+  {
+    "appid": 322330,
+    "title": "Don't Starve Together",
+    "aliases": ["饥荒联机版", "饥荒联机", "联机饥荒"],
+    "search": ["don't starve together", "dont starve together"]
+  },
+  {
+    "appid": 1426210,
+    "title": "It Takes Two",
+    "aliases": ["双人成行", "双人同行", "两人成行"],
+    "search": ["it takes two"]
+  },
+  {
+    "appid": 728880,
+    "title": "Overcooked! 2",
+    "aliases": ["胡闹厨房2", "分手厨房2", "煮糊了2", "煮过头2"],
+    "search": ["overcooked 2"]
+  },
+  {
+    "appid": 1623730,
+    "title": "Palworld",
+    "aliases": ["幻兽帕鲁", "帕鲁"],
+    "search": ["palworld"]
+  },
+  {
+    "appid": 1086940,
+    "title": "Baldur's Gate 3",
+    "aliases": ["博德之门3", "博德3", "博得之门3"],
+    "search": ["baldur's gate 3", "baldurs gate 3"]
+  },
+  {
+    "appid": 646570,
+    "title": "Slay the Spire",
+    "aliases": ["杀戮尖塔", "爬塔"],
+    "search": ["slay the spire"]
+  },
+  {
+    "appid": 2379780,
+    "title": "Balatro",
+    "aliases": ["小丑牌", "小丑扑克"],
+    "search": ["balatro"]
+  },
+  {
+    "appid": 588650,
+    "title": "Dead Cells",
+    "aliases": ["死亡细胞"],
+    "search": ["dead cells"]
+  },
+  {
+    "appid": 1794680,
+    "title": "Vampire Survivors",
+    "aliases": ["吸血鬼幸存者", "吸血鬼生还者"],
+    "search": ["vampire survivors"]
+  },
+  {
+    "appid": 632360,
+    "title": "Risk of Rain 2",
+    "aliases": ["雨中冒险2", "雨中冒险"],
+    "search": ["risk of rain 2"]
+  },
+  {
+    "appid": 553850,
+    "title": "HELLDIVERS 2",
+    "aliases": ["绝地潜兵2", "地狱潜者2", "潜兵2"],
+    "search": ["helldivers 2"]
+  },
+  {
+    "appid": 730,
+    "title": "Counter-Strike 2",
+    "aliases": ["反恐精英2", "cs2", "csgo", "反恐精英"],
+    "search": ["counter-strike 2", "counter strike 2"]
+  },
+  {
+    "appid": 570,
+    "title": "Dota 2",
+    "aliases": ["刀塔2", "刀塔", "dota2"],
+    "search": ["dota 2"]
+  },
+  {
+    "appid": 578080,
+    "title": "PUBG: BATTLEGROUNDS",
+    "aliases": ["绝地求生", "吃鸡", "pubg"],
+    "search": ["pubg"]
+  },
+  {
+    "appid": 230410,
+    "title": "Warframe",
+    "aliases": ["星际战甲", "战争框架"],
+    "search": ["warframe"]
+  },
+  {
+    "appid": 238960,
+    "title": "Path of Exile",
+    "aliases": ["流放之路", "poe"],
+    "search": ["path of exile"]
+  },
+  {
+    "appid": 227300,
+    "title": "Euro Truck Simulator 2",
+    "aliases": ["欧洲卡车模拟2", "欧卡2", "欧洲卡车"],
+    "search": ["euro truck simulator 2"]
+  },
+  {
+    "appid": 427520,
+    "title": "Factorio",
+    "aliases": ["异星工厂"],
+    "search": ["factorio"]
+  },
+  {
+    "appid": 526870,
+    "title": "Satisfactory",
+    "aliases": ["幸福工厂", "满意工厂"],
+    "search": ["satisfactory"]
+  },
+  {
+    "appid": 1366540,
+    "title": "Dyson Sphere Program",
+    "aliases": ["戴森球计划", "戴森球"],
+    "search": ["dyson sphere program"]
+  },
+  {
+    "appid": 457140,
+    "title": "Oxygen Not Included",
+    "aliases": ["缺氧"],
+    "search": ["oxygen not included"]
+  },
+  {
+    "appid": 323190,
+    "title": "Frostpunk",
+    "aliases": ["冰汽时代", "寒霜朋克"],
+    "search": ["frostpunk"]
+  },
+  {
+    "appid": 1601580,
+    "title": "Frostpunk 2",
+    "aliases": ["冰汽时代2", "寒霜朋克2"],
+    "search": ["frostpunk 2"]
+  },
+  {
+    "appid": 264710,
+    "title": "Subnautica",
+    "aliases": ["深海迷航", "美丽水世界"],
+    "search": ["subnautica"]
+  },
+  {
+    "appid": 648800,
+    "title": "Raft",
+    "aliases": ["木筏求生", "木筏"],
+    "search": ["raft"]
+  },
+  {
+    "appid": 892970,
+    "title": "Valheim",
+    "aliases": ["英灵神殿"],
+    "search": ["valheim"]
+  },
+  {
+    "appid": 242760,
+    "title": "The Forest",
+    "aliases": ["森林"],
+    "search": ["the forest"]
+  },
+  {
+    "appid": 1326470,
+    "title": "Sons Of The Forest",
+    "aliases": ["森林之子"],
+    "search": ["sons of the forest"]
+  },
+  {
+    "appid": 305620,
+    "title": "The Long Dark",
+    "aliases": ["漫漫长夜"],
+    "search": ["the long dark"]
+  },
+  {
+    "appid": 1551360,
+    "title": "Forza Horizon 5",
+    "aliases": ["极限竞速地平线5", "地平线5", "废渣5"],
+    "search": ["forza horizon 5"]
+  },
+  {
+    "appid": 289070,
+    "title": "Sid Meier's Civilization VI",
+    "aliases": ["文明6", "文明vi", "文明六"],
+    "search": ["civilization vi", "civilization 6"]
+  },
+  {
+    "appid": 255710,
+    "title": "Cities: Skylines",
+    "aliases": ["城市天际线", "天际线", "都市天际线"],
+    "search": ["cities skylines"]
+  },
+  {
+    "appid": 949230,
+    "title": "Cities: Skylines II",
+    "aliases": ["城市天际线2", "天际线2", "都市天际线2"],
+    "search": ["cities skylines ii", "cities skylines 2"]
+  },
+  {
+    "appid": 281990,
+    "title": "Stellaris",
+    "aliases": ["群星"],
+    "search": ["stellaris"]
+  },
+  {
+    "appid": 394360,
+    "title": "Hearts of Iron IV",
+    "aliases": ["钢铁雄心4", "钢4", "钢铁雄心iv"],
+    "search": ["hearts of iron iv", "hoi4"]
+  },
+  {
+    "appid": 1158310,
+    "title": "Crusader Kings III",
+    "aliases": ["十字军之王3", "王国风云3", "ck3"],
+    "search": ["crusader kings iii", "crusader kings 3"]
+  },
+  {
+    "appid": 261550,
+    "title": "Mount & Blade II: Bannerlord",
+    "aliases": ["骑马与砍杀2", "骑砍2", "霸主"],
+    "search": ["mount blade ii bannerlord", "bannerlord"]
+  },
+  {
+    "appid": 489830,
+    "title": "The Elder Scrolls V: Skyrim Special Edition",
+    "aliases": ["上古卷轴5", "老滚5", "天际"],
+    "search": ["skyrim special edition", "skyrim"]
+  },
+  {
+    "appid": 377160,
+    "title": "Fallout 4",
+    "aliases": ["辐射4", "废土4"],
+    "search": ["fallout 4"]
+  },
+  {
+    "appid": 1716740,
+    "title": "Starfield",
+    "aliases": ["星空"],
+    "search": ["starfield"]
+  },
+  {
+    "appid": 990080,
+    "title": "Hogwarts Legacy",
+    "aliases": ["霍格沃茨之遗", "霍格沃兹之遗", "哈利波特"],
+    "search": ["hogwarts legacy"]
+  },
+  {
+    "appid": 1687950,
+    "title": "Persona 5 Royal",
+    "aliases": ["女神异闻录5皇家版", "女神异闻录5", "p5r", "p5"],
+    "search": ["persona 5 royal"]
+  },
+  {
+    "appid": 1113000,
+    "title": "Persona 4 Golden",
+    "aliases": ["女神异闻录4黄金版", "女神异闻录4", "p4g"],
+    "search": ["persona 4 golden"]
+  },
+  {
+    "appid": 2050650,
+    "title": "Resident Evil 4",
+    "aliases": ["生化危机4重制版", "生化危机4", "生化4", "re4"],
+    "search": ["resident evil 4"]
+  },
+  {
+    "appid": 883710,
+    "title": "Resident Evil 2",
+    "aliases": ["生化危机2重制版", "生化危机2", "生化2", "re2"],
+    "search": ["resident evil 2"]
+  },
+  {
+    "appid": 1196590,
+    "title": "Resident Evil Village",
+    "aliases": ["生化危机8", "生化8", "生化危机村庄"],
+    "search": ["resident evil village", "resident evil 8"]
+  },
+  {
+    "appid": 524220,
+    "title": "NieR:Automata",
+    "aliases": ["尼尔机械纪元", "尼尔自动人形", "2b小姐姐"],
+    "search": ["nier automata"]
+  },
+  {
+    "appid": 1462040,
+    "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+    "aliases": ["最终幻想7重制版", "最终幻想7", "ff7重制版", "ff7"],
+    "search": ["final fantasy vii remake", "ff7 remake"]
+  },
+  {
+    "appid": 39210,
+    "title": "FINAL FANTASY XIV Online",
+    "aliases": ["最终幻想14", "ff14", "狒狒14"],
+    "search": ["final fantasy xiv", "ff14"]
+  },
+  {
+    "appid": 550,
+    "title": "Left 4 Dead 2",
+    "aliases": ["求生之路2", "生存之旅2", "l4d2"],
+    "search": ["left 4 dead 2"]
+  },
+  {
+    "appid": 620,
+    "title": "Portal 2",
+    "aliases": ["传送门2"],
+    "search": ["portal 2"]
+  },
+  {
+    "appid": 220,
+    "title": "Half-Life 2",
+    "aliases": ["半条命2", "半衰期2"],
+    "search": ["half-life 2", "half life 2"]
+  },
+  {
+    "appid": 945360,
+    "title": "Among Us",
+    "aliases": ["太空狼人杀", "在我们之间"],
+    "search": ["among us"]
+  },
+  {
+    "appid": 1568590,
+    "title": "Goose Goose Duck",
+    "aliases": ["鹅鸭杀", "鹅鹅鸭"],
+    "search": ["goose goose duck"]
+  },
+  {
+    "appid": 1260320,
+    "title": "Party Animals",
+    "aliases": ["猛兽派对", "动物派对"],
+    "search": ["party animals"]
+  },
+  {
+    "appid": 739630,
+    "title": "Phasmophobia",
+    "aliases": ["恐鬼症"],
+    "search": ["phasmophobia"]
+  },
+  {
+    "appid": 1966720,
+    "title": "Lethal Company",
+    "aliases": ["致命公司"],
+    "search": ["lethal company"]
+  },
+  {
+    "appid": 1868140,
+    "title": "DAVE THE DIVER",
+    "aliases": ["潜水员戴夫", "戴夫潜水"],
+    "search": ["dave the diver"]
+  },
+  {
+    "appid": 1313140,
+    "title": "Cult of the Lamb",
+    "aliases": ["咩咩启示录", "小羊教"],
+    "search": ["cult of the lamb"]
+  },
+  {
+    "appid": 268910,
+    "title": "Cuphead",
+    "aliases": ["茶杯头"],
+    "search": ["cuphead"]
+  },
+  {
+    "appid": 1057090,
+    "title": "Ori and the Will of the Wisps",
+    "aliases": ["奥日与萤火意志", "奥日2", "精灵与萤火意志"],
+    "search": ["ori and the will of the wisps"]
+  },
+  {
+    "appid": 477160,
+    "title": "Human Fall Flat",
+    "aliases": ["人类一败涂地"],
+    "search": ["human fall flat"]
+  },
+  {
+    "appid": 613100,
+    "title": "House Flipper",
+    "aliases": ["房产达人", "房屋翻新大师"],
+    "search": ["house flipper"]
+  },
+  {
+    "appid": 1290000,
+    "title": "PowerWash Simulator",
+    "aliases": ["高压水枪模拟器", "冲就完事模拟器"],
+    "search": ["powerwash simulator"]
+  },
+  {
+    "appid": 535930,
+    "title": "Two Point Hospital",
+    "aliases": ["双点医院"],
+    "search": ["two point hospital"]
+  }
+]
